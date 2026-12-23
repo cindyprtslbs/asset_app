@@ -151,5 +151,5 @@ class AssetService {
     _checkStatus(res, const [200, 204], 'Gagal menghapus aset');
   }
 
-  void close() => _client.close();
+  void close() => _client.close(); 
 }
