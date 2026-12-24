@@ -1,6 +1,6 @@
 # asset_app
 
-A new Flutter project.
+A Management Asset App.
 
 ## Getting Started
 
